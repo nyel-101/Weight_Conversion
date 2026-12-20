@@ -5,6 +5,7 @@ A project repository for Weight_Conversion.
 ## Project Structure
 
 - `LICENSE`
+- `README.md`
 - `Weight_Conversion/`
 - `furry/`
 - `fury/`
